@@ -154,7 +154,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
             href="#drop"
             className="pgc-scroll-cta pgc-shop-now pointer-events-auto relative z-30 mt-8 inline-flex h-12 items-center rounded-full px-6 text-sm font-semibold text-[#1a1016] no-underline"
           >
-            Shop Our New Collection
+            Buy now
           </a>
           <HeroCollage />
         </div>
@@ -209,11 +209,22 @@ export default function Home({ loaderData }: Route.ComponentProps) {
         </div>
       </section>
       </HeartShower>
-      <section className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-5 pt-6 pb-16 md:grid-cols-3 md:pb-24" aria-label="Gallery">
-        <img src="/brand/hero.jpg" alt="" className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] object-cover md:col-span-2 md:row-start-1 md:aspect-auto md:h-96" />
-        <img src="/brand/portrait.jpg" alt="" className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] object-cover md:col-start-3 md:row-start-1 md:aspect-auto md:h-96" />
-        <img src="/brand/stickers/club-girl.jpg" alt="" className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] object-cover md:col-start-1 md:row-start-2 md:aspect-auto md:h-96" />
-        <img src="/brand/wordmark.png" alt="" className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] bg-[#1a1016] object-cover md:col-span-2 md:col-start-2 md:row-start-2 md:aspect-auto md:h-96" />
+      <section className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-5 pt-6 pb-16 sm:grid-cols-3 md:pb-24" aria-label="Gallery">
+        <img
+          src="/brand/portrait-fill.jpg"
+          alt="Play Girlz Club portrait"
+          className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] bg-[#9994C0] object-cover"
+        />
+        <img
+          src="/brand/bunny-call.jpg"
+          alt="Play Girlz Club bunny"
+          className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] bg-[#FFBFE2] object-contain"
+        />
+        <img
+          src="/brand/winter-girl.jpg"
+          alt="Play Girlz Club winter"
+          className="aspect-square w-full rounded-3xl border-2 border-[#f3aacb] bg-[#D9ECFF] object-contain"
+        />
       </section>
     </main>
   );
