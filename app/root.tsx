@@ -44,7 +44,7 @@ export const links: Route.LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap",
+    href: "https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Pacifico&display=swap",
   },
   { rel: "icon", href: "/favicon.png", type: "image/png" },
 ];

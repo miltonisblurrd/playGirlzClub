@@ -180,20 +180,49 @@ export default function Home({ loaderData }: Route.ComponentProps) {
       </section>
 
       <HeartShower>
-      <section id="about" className="mx-auto grid max-w-6xl items-center gap-8 px-5 py-20 md:grid-cols-2 md:py-28">
+      <section id="about" className="mx-auto grid max-w-6xl items-start gap-8 px-5 py-20 md:grid-cols-2 md:gap-12 md:py-28">
         <img
           src="/brand/xena.jpg"
           alt="Xena"
-          className="aspect-square w-full rounded-[2rem] border-2 border-[#f3aacb] object-cover object-[center_42%]"
+          className="aspect-square w-full rounded-[2rem] border-2 border-[#f3aacb] object-cover object-[center_42%] md:sticky md:top-28 md:z-10"
         />
         <div>
-          <p className="text-sm font-semibold tracking-[0.22em] text-[#c2186a] uppercase">Founder</p>
-          <h2 className="mt-3 text-5xl font-black tracking-tight">XENA</h2>
-          <p className="mt-6 text-lg leading-relaxed text-[#4a3040]">
-            Xena started Play Girlz Club so the name could stand apart from the nail work. The
-            character, the pink, and this drop are the first public piece of that club. Her photo
-            and the longer story replace this frame when she sends them.
+          <h2 className="text-5xl leading-none font-black tracking-tight md:text-7xl">
+            Meet Xena ♡ Founder of <span className="pgc-girlz text-[#c2186a]">Playgirlz</span> Club
+          </h2>
+          <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#4a3040]">
+            <p>
+              Xena started Playgirlz Club to stand apart from her nail work and create something
+              uniquely her own.
+            </p>
+            <p>
+              Based in Las Vegas, Playgirlz Club has been providing nail services since 2020. What
+              began as a love for art as a kid has grown into a thriving career rooted in creativity
+              and self expression.
+            </p>
+            <p>
+              From eccentric nail art to customized designs, Xena specializes in looks that celebrate
+              individuality. Her mission is to explore and share all forms of expression with her
+              community.
+            </p>
+          </div>
+          <blockquote className="relative mt-8 rounded-[2rem] border-2 border-[#f3aacb] bg-white/80 px-6 pt-10 pb-12 md:px-8">
+            <span aria-hidden="true" className="pgc-script absolute top-3 left-5 text-6xl leading-none text-[#e85aad] md:text-7xl">
+              “
+            </span>
+            <p className="text-lg leading-relaxed font-semibold text-[#1a1016] md:text-xl">
+              I’m so excited to share what I’ve been working on for so long! This drop will be the
+              first of many & I can’t wait to see where this journey takes us. Thank you for all the
+              support over the years, I appreciate every one of you ♡
+            </p>
+            <span aria-hidden="true" className="pgc-script absolute right-5 bottom-1 text-6xl leading-none text-[#e85aad] md:text-7xl">
+              ”
+            </span>
+          </blockquote>
+          <p className="mt-8 text-sm font-semibold tracking-[0.22em] text-[#c2186a] uppercase">
+            Owner of Playgirlz Club
           </p>
+          <p className="pgc-script mt-1 text-6xl leading-none text-[#c2186a] md:text-7xl">Xena</p>
           <div className="mt-8 flex items-center gap-4 text-[#1a1016]">
             <a href={INSTAGRAM_URL} aria-label="Instagram" className="text-[#c2186a]">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">

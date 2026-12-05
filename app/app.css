@@ -3,7 +3,6 @@
 
 html,
 body {
-  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
@@ -311,6 +310,11 @@ body:has(.drawer-left[open]) {
   font-family: "Bagel Fat One", "Segoe UI", cursive;
   font-weight: 400;
   letter-spacing: 0.02em;
+}
+
+.pgc-script {
+  font-family: "Pacifico", "Segoe Script", cursive;
+  font-weight: 400;
 }
 
 @keyframes pgc-bill {
