@@ -19,6 +19,7 @@ import { Splash } from "~/components/Splash";
 import { Header } from "~/components/Header";
 import { MarqueeBanner } from "~/components/MarqueeBanner";
 import { SearchDrawer } from "~/components/SearchDrawer";
+import { SITE_DESCRIPTION, SITE_TITLE } from "~/lib/brand";
 import { CartProvider } from "~/lib/cart";
 import { cartHandlers } from "~/lib/cart-handlers";
 import { createRequestCustomerAccount, customerAccountContext } from "~/lib/customer-account";
@@ -37,6 +38,24 @@ import {
 import type { Route } from "./+types/root";
 
 import appStylesHref from "./app.css?url";
+
+export function meta({ location }: Route.MetaArgs) {
+  const image = new URL("/brand/og.jpg", location.origin).href;
+  return [
+    { title: SITE_TITLE },
+    { name: "description", content: SITE_DESCRIPTION },
+    { property: "og:title", content: SITE_TITLE },
+    { property: "og:description", content: SITE_DESCRIPTION },
+    { property: "og:image", content: image },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: SITE_TITLE },
+    { name: "twitter:description", content: SITE_DESCRIPTION },
+    { name: "twitter:image", content: image },
+  ];
+}
 
 export const links: Route.LinksFunction = () => [
   { rel: "stylesheet", href: appStylesHref },

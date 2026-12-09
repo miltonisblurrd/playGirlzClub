@@ -15,7 +15,8 @@ import { openCartDrawer } from "~/lib/cart-drawer";
 import { formatPrice, salePercent } from "~/lib/money";
 import { ProductProvider, useProductForm } from "~/lib/product";
 import { storefrontClientContext } from "~/lib/storefront";
-import { formatPageTitle, getShopNameFromRootMatch } from "~/lib/storefront-shop";
+import { SITE_DESCRIPTION, SITE_TITLE } from "~/lib/brand";
+import { formatPageTitle } from "~/lib/storefront-shop";
 
 import type { Route } from "./+types/product";
 
@@ -133,14 +134,10 @@ const PRODUCT_QUERY = gql(
   [PRODUCT_VARIANT_FRAGMENT, PRODUCT_CARD_FRAGMENT],
 );
 
-export function meta({ matches }: Route.MetaArgs) {
-  const shopName = getShopNameFromRootMatch(matches[0]);
+export function meta(_args: Route.MetaArgs) {
   return [
-    { title: formatPageTitle("Product", shopName) },
-    {
-      name: "description",
-      content: `Shop the ${shopName} product detail page.`,
-    },
+    { title: formatPageTitle("Product", SITE_TITLE) },
+    { name: "description", content: SITE_DESCRIPTION },
   ];
 }
 

@@ -7,7 +7,7 @@ import { ScrollCue } from "~/components/ScrollCue";
 import { HeartShower } from "~/components/HeartShower";
 import { HeroCollage } from "~/components/HeroCollage";
 import { StoryFill } from "~/components/StoryFill";
-import { BRAND_NAME, DROP_DATE, EMAIL, INSTAGRAM_URL } from "~/lib/brand";
+import { EMAIL, INSTAGRAM_URL, SITE_DESCRIPTION, SITE_TITLE } from "~/lib/brand";
 import { storefrontClientContext } from "~/lib/storefront";
 
 import type { Route } from "./+types/home";
@@ -105,12 +105,8 @@ const DROP = [
 
 export function meta() {
   return [
-    { title: `${BRAND_NAME} — ${DROP_DATE} drop` },
-    {
-      name: "description",
-      content:
-        "Play Girlz Club is Zena’s product world. A birthday drop of stickers.",
-    },
+    { title: SITE_TITLE },
+    { name: "description", content: SITE_DESCRIPTION },
   ];
 }
 

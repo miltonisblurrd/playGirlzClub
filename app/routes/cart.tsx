@@ -5,12 +5,13 @@ import { publishCartViewed } from "~/components/AnalyticsTrackers";
 import { CartLineItem } from "~/components/CartDrawer";
 import { useCart } from "~/lib/cart";
 import { formatPrice } from "~/lib/money";
-import { formatPageTitle, getShopNameFromRootMatch } from "~/lib/storefront-shop";
+import { SITE_TITLE } from "~/lib/brand";
+import { formatPageTitle } from "~/lib/storefront-shop";
 
 import type { Route } from "./+types/cart";
 
-export function meta({ matches }: Route.MetaArgs) {
-  return [{ title: formatPageTitle("Cart", getShopNameFromRootMatch(matches[0])) }];
+export function meta(_args: Route.MetaArgs) {
+  return [{ title: formatPageTitle("Cart", SITE_TITLE) }];
 }
 
 export default function CartRoute() {
