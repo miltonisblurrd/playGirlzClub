@@ -7,7 +7,7 @@ import { ScrollCue } from "~/components/ScrollCue";
 import { HeartShower } from "~/components/HeartShower";
 import { HeroCollage } from "~/components/HeroCollage";
 import { StoryFill } from "~/components/StoryFill";
-import { EMAIL, INSTAGRAM_URL, SITE_DESCRIPTION, SITE_TITLE } from "~/lib/brand";
+import { EMAIL, INSTAGRAM_URL, pageMeta } from "~/lib/brand";
 import { storefrontClientContext } from "~/lib/storefront";
 
 import type { Route } from "./+types/home";
@@ -104,10 +104,7 @@ const DROP = [
 ] as const;
 
 export function meta() {
-  return [
-    { title: SITE_TITLE },
-    { name: "description", content: SITE_DESCRIPTION },
-  ];
+  return pageMeta();
 }
 
 export async function loader({ context }: Route.LoaderArgs) {

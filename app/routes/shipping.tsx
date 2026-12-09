@@ -1,15 +1,12 @@
-import { EMAIL } from "~/lib/brand";
+import { EMAIL, pageMeta } from "~/lib/brand";
 
 import type { Route } from "./+types/shipping";
 
 export function meta(_args: Route.MetaArgs) {
-  return [
-    { title: "Shipping and Refunds — Play Girlz Club" },
-    {
-      name: "description",
-      content: "Shipping and refunds for Play Girlz Club stickers.",
-    },
-  ];
+  return pageMeta(
+    "Shipping and Refunds — Play Girlz Club",
+    "Shipping and refunds for Play Girlz Club stickers.",
+  );
 }
 
 export default function Shipping() {

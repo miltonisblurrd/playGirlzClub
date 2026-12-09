@@ -1,15 +1,12 @@
-import { EMAIL } from "~/lib/brand";
+import { EMAIL, pageMeta } from "~/lib/brand";
 
 import type { Route } from "./+types/privacy";
 
 export function meta(_args: Route.MetaArgs) {
-  return [
-    { title: "Privacy Policy — Play Girlz Club" },
-    {
-      name: "description",
-      content: "How Play Girlz Club handles your info. We only keep what we need to send your order.",
-    },
-  ];
+  return pageMeta(
+    "Privacy Policy — Play Girlz Club",
+    "How Play Girlz Club handles your info. We only keep what we need to send your order.",
+  );
 }
 
 export default function Privacy() {

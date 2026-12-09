@@ -19,16 +19,13 @@ import {
 import { ProductCard } from "~/components/ProductCard";
 import { loadSearchPage, type SearchPageData } from "~/lib/search";
 import { storefrontClientContext } from "~/lib/storefront";
-import { SITE_DESCRIPTION, SITE_TITLE } from "~/lib/brand";
+import { pageMeta, SITE_TITLE } from "~/lib/brand";
 import { formatPageTitle } from "~/lib/storefront-shop";
 
 import type { Route } from "./+types/search";
 
 export function meta(_args: Route.MetaArgs) {
-  return [
-    { title: formatPageTitle("Search", SITE_TITLE) },
-    { name: "description", content: SITE_DESCRIPTION },
-  ];
+  return pageMeta(formatPageTitle("Search", SITE_TITLE));
 }
 
 export async function loader({ context, request }: Route.LoaderArgs) {

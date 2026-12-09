@@ -15,7 +15,7 @@ import { openCartDrawer } from "~/lib/cart-drawer";
 import { formatPrice, salePercent } from "~/lib/money";
 import { ProductProvider, useProductForm } from "~/lib/product";
 import { storefrontClientContext } from "~/lib/storefront";
-import { SITE_DESCRIPTION, SITE_TITLE } from "~/lib/brand";
+import { pageMeta, SITE_TITLE } from "~/lib/brand";
 import { formatPageTitle } from "~/lib/storefront-shop";
 
 import type { Route } from "./+types/product";
@@ -135,10 +135,7 @@ const PRODUCT_QUERY = gql(
 );
 
 export function meta(_args: Route.MetaArgs) {
-  return [
-    { title: formatPageTitle("Product", SITE_TITLE) },
-    { name: "description", content: SITE_DESCRIPTION },
-  ];
+  return pageMeta(formatPageTitle("Product", SITE_TITLE));
 }
 
 export async function loader({ context, params, request }: Route.LoaderArgs) {
